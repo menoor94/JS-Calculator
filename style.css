@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+:root {
+  --primary-color: #05072c;
+  --clear-color: rgb(82, 5, 5);
+  --operator-color: rgb(39, 60, 63);
+}
+@font-face {
+  font-family: "roboto";
+  src:
+    local("Roboto Bold"),
+    url(./fonts/Roboto-Bold.ttf) format(truetype);
+  font-style: normal;
+  font-weight: bold;
+}
+body {
+  font-size: 62.5%;
+  font-family: "roboto";
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(7, 0, 24, 0.473);
+}
+
+main {
+  margin-top: 10rem;
+  width: 70vw;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.display > input {
+  height: 2rem;
+  width: 100%;
+  box-shadow: 0 0 10px rgb(0, 0, 0, 0.4);
+  border: none;
+  margin-bottom: 0.4rem;
+  border-radius: 0.2rem;
+}
+@media (min-width: 200px) and (max-width: 699px) {
+  .btn {
+    width: 3rem !important;
+    height: 2rem;
+  }
+  .zero {
+    width: 6.42rem !important;
+  }
+}
+@media (min-width: 700px) and (max-width: 900px) {
+  .btn {
+    width: 5rem;
+    height: 2rem;
+    font-size: 1rem;
+  }
+}
+@media (min-width: 901px) {
+  .btn {
+    font-size: 1.3rem !important;
+    width: 7rem;
+    height: 2.5rem;
+    font-size: 1rem;
+  }
+  .zero {
+    width: 14.42rem !important;
+  }
+  #output {
+    height: 2.5rem;
+    font-size: 1.3rem !important;
+  }
+}
+.btn {
+  font-family: "roboto";
+  font-size: 1rem;
+  border-radius: 1.2rem;
+  border: none;
+  margin: 0.1rem;
+  cursor: pointer;
+  background-color: var(--primary-color);
+  color: white;
+  opacity: 90%;
+}
+.btn:hover {
+  opacity: 100%;
+}
+.btn:active {
+  opacity: 60%;
+}
+.zero {
+  width: 10.4rem;
+}
+#backspace,
+#clear {
+  background-color: var(--clear-color);
+}
+
+#backspace:hover,
+#clear:hover {
+  background-color: rgb(100, 8, 8);
+}
+#output {
+  background-color: var(--primary-color);
+  opacity: 90%;
+  font-family: "roboto";
+  font-size: 1rem;
+  color: white;
+  font-size: 1rem;
+  padding: 1rem;
+  border-radius: 1.2rem;
+}
+.operator {
+  background-color: var(--operator-color);
+}
+.operator:hover {
+  background-color: rgb(53, 82, 87);
+}
+.equal,
+.equal:hover {
+  background-color: rgb(7, 121, 121);
+}
+.super {
+  background-color: rgb(3, 18, 59);
+}
